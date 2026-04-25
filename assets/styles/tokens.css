@@ -1,0 +1,46 @@
+﻿/* Design tokens: centralized brand, type, spacing, and motion values. */
+:root {
+  --color-ink-900: #10212a;
+  --color-ink-800: #1a313c;
+  --color-ink-700: #304b57;
+  --color-ink-400: #758f99;
+  --color-surface: #f4f8f9;
+  --color-white: #ffffff;
+  --color-primary: #3f7f90;
+  --color-primary-strong: #2c6676;
+  --color-accent: #f2b138;
+  --color-border: #d8e3e6;
+
+  --font-heading: "Plus Jakarta Sans", "Segoe UI", sans-serif;
+  --font-body: "Manrope", "Segoe UI", sans-serif;
+
+  --radius-xs: 0.35rem;
+  --radius-sm: 0.6rem;
+  --radius-md: 0.9rem;
+  --radius-lg: 1.2rem;
+
+  --shadow-soft: 0 10px 30px rgba(11, 61, 78, 0.08);
+  --shadow-lift: 0 18px 38px rgba(11, 61, 78, 0.16);
+
+  --container-width: 72rem;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+
+  --text-sm: clamp(0.86rem, 0.84rem + 0.12vw, 0.95rem);
+  --text-base: clamp(1rem, 0.97rem + 0.2vw, 1.1rem);
+  --text-lg: clamp(1.12rem, 1.02rem + 0.42vw, 1.4rem);
+  --text-xl: clamp(1.26rem, 1.15rem + 0.56vw, 1.64rem);
+  --text-2xl: clamp(1.55rem, 1.33rem + 1.1vw, 2.3rem);
+  --text-3xl: clamp(2rem, 1.66rem + 1.7vw, 3.1rem);
+
+  --ease-standard: 240ms ease;
+}

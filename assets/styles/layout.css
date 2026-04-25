@@ -1,0 +1,74 @@
+﻿.container {
+  width: min(100% - 2rem, var(--container-width));
+  margin-inline: auto;
+}
+
+.section {
+  padding-block: clamp(3.5rem, 6vw, 6.2rem);
+}
+
+.section-heading {
+  max-width: 42rem;
+  margin-bottom: var(--space-10);
+  text-align: center;
+  margin-inline: auto;
+}
+
+.section-heading--left {
+  text-align: left;
+  margin-inline: 0;
+}
+
+.section-heading h2 {
+  font-size: var(--text-2xl);
+  margin-top: var(--space-3);
+}
+
+.section-heading p {
+  margin-top: var(--space-4);
+}
+
+.section-heading--light h2,
+.section-heading--light p {
+  color: #eef4f7;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.eyebrow::before {
+  content: "";
+  width: 1.7rem;
+  height: 0.15rem;
+  background: currentColor;
+  border-radius: var(--radius-xs);
+}
+
+.card-grid {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.card-grid--three {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+@media (min-width: 46rem) {
+  .card-grid--three {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 64rem) {
+  .card-grid--three {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
